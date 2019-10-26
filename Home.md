@@ -1,23 +1,23 @@
 List of all supported _perfecto_ checks.
 
-* `PF1` Checks all spec data for useless spaces;
-* `PF2` Checks all spec data for lines longer than 80 symbols;
-* `PF3` Checks release tag for using `%{?dist}` macro;
-* `PF4` Checks all scriptlets for using paths instead of macroses;
-* `PF5` Checks `install` and `clean` scriptlets for problems with `%{buildroot}` macro;
-* `PF6` Checks all scriptlets for dissimilar redirect to `/dev/null`;
-* `PF7` Checks changelog for misformatted records;
-* `PF8` Checks `build`, `install` and `check` scriptlets for using `make` which can be simplified;
-* `PF9` Checks header for required tags;
-* `PF10` Checks all spec data for unescaped percentage symbol;
-* `PF11` Checks position of `%global` and `%define` keywords;
-* `PF12` Checks length of separator comments;
-* `PF13` Checks `files` section for `%defattr`;
-* `PF14` Checks all spec data for useless binaries macroses;
-* `PF15` Checks all spec data for empty sections;
-* `PF16` Checks `files` section for indentations;
-* `PF17` Checks `setup` section options;
-* `PF18` Checks all spec data for empty lines at the end;
-* `PF19` Checks bash loops formatting;
+* [`PF1`](PF1) Checks all spec data for useless spaces;
+* [`PF2`](PF2) Checks all spec data for lines longer than 80 symbols;
+* [`PF3`](PF3) Checks release tag for using `%{?dist}` macro;
+* [`PF4`](PF4) Checks all scriptlets for using paths instead of macroses;
+* [`PF5`](PF5) Checks `install` and `clean` scriptlets for problems with `%{buildroot}` macro;
+* [`PF6`](PF6) Checks all scriptlets for dissimilar redirect to `/dev/null`;
+* [`PF7`](PF7) Checks changelog for misformatted records;
+* [`PF8`](PF8) Checks `build`, `install` and `check` scriptlets for using `make` which can be simplified;
+* [`PF9`](PF9) Checks header for required tags;
+* [`PF10`](PF10) Checks all spec data for unescaped percentage symbol;
+* [`PF11`](PF11) Checks position of `%global` and `%define` keywords;
+* [`PF12`](PF12) Checks length of separator comments;
+* [`PF13`](PF13) Checks `files` section for `%defattr`;
+* [`PF14`](PF14) Checks all spec data for useless binaries macroses;
+* [`PF15`](PF15) Checks all spec data for empty sections;
+* [`PF16`](PF16) Checks `files` section for indentations;
+* [`PF17`](PF17) Checks `setup` section options;
+* [`PF18`](PF18) Checks all spec data for empty lines at the end;
+* [`PF19`](PF19) Checks bash loops formatting;
 * [`PF20`](PF20) Checks sources URLs for HTTPS support;
-* `PF21` Checks `%check` scriptlet for using `%{_without_check}` macro.
+* [`PF21`](PF21) Checks `%check` scriptlet for using `%{_without_check}` macro.
