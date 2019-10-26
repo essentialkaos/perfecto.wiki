@@ -20,4 +20,4 @@ List of all supported _perfecto_ checks.
 * [`PF18`](PF18) Checks all spec data for empty lines at the end;
 * [`PF19`](PF19) Checks bash loops formatting;
 * [`PF20`](PF20) Checks sources URLs for HTTPS support;
-* [`PF21`](PF21) Checks `%check` scriptlet for using `%{_without_check}` macro.
+* [`PF21`](PF21) Checks `%check` scriptlet for using `%{_without_check}` and `%{_with_check}` macroses.
