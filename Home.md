@@ -19,4 +19,4 @@
 * `PF17` Checks `setup` section options;
 * `PF18` Checks all spec data for empty lines at the end;
 * `PF19` Checks bash loops formatting;
-* `PF20` Checks sources URLs for HTTPS support.
+* [`PF20`](PF20) Checks sources URLs for HTTPS support.
