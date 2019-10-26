@@ -1,4 +1,4 @@
-## Checks
+List of all supported _perfecto_ checks.
 
 * `PF1` Checks all spec data for useless spaces;
 * `PF2` Checks all spec data for lines longer than 80 symbols;
