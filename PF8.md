@@ -9,6 +9,7 @@ make -j2
 
 %install
 rm -rf %{buildroot}
+
 make DESTDIR=%{buildroot} install
 ```
 
@@ -19,6 +20,7 @@ make DESTDIR=%{buildroot} install
 
 %install
 rm -rf %{buildroot}
+
 %{make_install}
 ```
 
