@@ -19,7 +19,9 @@ There are several uses for a `%{?dist}` tag. The original purpose was so that a 
 - it differentiates multiple packages which would otherwise have the same `%{name}-%{version}-%{release}`, but very different dependencies.
 - it allows for a conditional check in the spec to deal with the differing dependencies.
 
+### Links
 
+- https://docs.fedoraproject.org/en-US/packaging-guidelines/DistTag/
 
 
 
