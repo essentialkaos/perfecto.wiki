@@ -6,6 +6,8 @@ Checks all spec data for useless spaces.
 
 ```specfile
 %install
+rm -rf %{buildroot}
+
 %{make_install} PREFIX=%{buildroot}%{_prefix} ↵
 ```
 
@@ -13,6 +15,8 @@ Checks all spec data for useless spaces.
 
 ```specfile
 %install
+rm -rf %{buildroot}
+
 %{make_install} PREFIX=%{buildroot}%{_prefix}↵
 ```
 
