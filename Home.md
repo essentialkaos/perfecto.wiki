@@ -9,7 +9,7 @@ List of all supported _perfecto_ checks.
 * [`PF7`](PF7) Checks changelog for misformatted records;
 * [`PF8`](PF8) Checks `build`, `install` and `check` scriptlets for using `make` which can be simplified;
 * [`PF9`](PF9) Checks header for required tags;
-* [`PF10`](PF10) Checks all spec data for unescaped percentage symbol;
+* [`PF10`](PF10) Checks all spec data for an unescaped percentage symbol;
 * [`PF11`](PF11) Checks position of `%global` and `%define` keywords;
 * [`PF12`](PF12) Checks length of separator comments;
 * [`PF13`](PF13) Checks `files` section for `%defattr`;
