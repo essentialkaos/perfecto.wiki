@@ -5,12 +5,16 @@ Checks all scriptlets for using paths instead of macroses.
 ### Problematic code
 ```specfile
 %install
+rm -rf %{buildroot}
+
 install -pm 644 file %{buildroot}/etc/myapp.conf
 ```
 
 ### Correct code
 ```specfile
 %install
+rm -rf %{buildroot}
+
 install -pm 644 file %{buildroot}%{_sysconfdir}/myapp.conf
 ```
 
