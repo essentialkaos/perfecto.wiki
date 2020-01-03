@@ -8,6 +8,8 @@ Checks `build`, `install`, and `clean` scriptlets for using variables instead of
 gcc $RPM_OPT_FLAGS -o myapp myapp.c
 
 %install
+rm -rf %{buildroot}
+
 install -pm myapp $RPM_BUILD_ROOT%{_usr}/
 ```
 
@@ -17,6 +19,8 @@ install -pm myapp $RPM_BUILD_ROOT%{_usr}/
 gcc %{optflags} -o myapp myapp.c
 
 %install
+rm -rf %{buildroot}
+
 install -pm myapp %{buildroot}%{_usr}/
 ```
 
