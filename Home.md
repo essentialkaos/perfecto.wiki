@@ -11,7 +11,7 @@ List of all supported _perfecto_ checks.
 * [`PF9`](PF9) Checks header for required tags;
 * [`PF10`](PF10) Checks all spec data for an unescaped percentage symbol;
 * [`PF11`](PF11) Checks position of `%global` and `%define` keywords;
-* [`PF12`](PF12) Checks length of separator comments;
+* [`PF12`](PF12) Checks the length of separator comments;
 * [`PF13`](PF13) Checks `files` section for `%defattr`;
 * [`PF14`](PF14) Checks all spec data for useless binaries macroses;
 * [`PF15`](PF15) Checks all spec data for empty sections;
