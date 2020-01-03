@@ -4,13 +4,15 @@ Checks all spec data for useless spaces.
 
 ### Problematic code
 
-```
+```specfile
+%install
 %{make_install} PREFIX=%{buildroot}%{_prefix} ↵
 ```
 
 ### Correct code
 
-```
+```specfile
+%install
 %{make_install} PREFIX=%{buildroot}%{_prefix}↵
 ```
 
