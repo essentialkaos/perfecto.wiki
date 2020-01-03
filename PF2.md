@@ -1,6 +1,6 @@
 ### Description
 
-Checks all spec data for lines longer than 80 symbols.
+Checks full spec data for lines longer than 80 symbols.
 
 ### Problematic code
 
@@ -22,4 +22,4 @@ Checks all spec data for lines longer than 80 symbols.
 
 ### Rationale
 
-80 symbols is optimal line length for reading and editing spec code in terminal code editors (_like_ `vim` _or_ `nano`).
+80 symbols are optimal line length for reading and editing spec code in terminal code editors (_like_ `vim` _or_ `nano`).
