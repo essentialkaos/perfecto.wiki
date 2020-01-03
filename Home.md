@@ -4,7 +4,7 @@ List of all supported _perfecto_ checks.
 * [`PF2`](PF2) Checks all spec data for lines longer than 80 symbols;
 * [`PF3`](PF3) Checks release tag for using `%{?dist}` macro;
 * [`PF4`](PF4) Checks all scriptlets for using paths instead of macroses;
-* [`PF5`](PF5) Checks `install` and `clean` scriptlets for problems with `%{buildroot}` macro;
+* [`PF5`](PF5) Checks `install` and `clean` scriptlets for using variables instead of macroses;
 * [`PF6`](PF6) Checks all scriptlets for dissimilar redirect to `/dev/null`;
 * [`PF7`](PF7) Checks changelog for misformatted records;
 * [`PF8`](PF8) Checks `build`, `install` and `check` scriptlets for using `make` which can be simplified;
