@@ -24,3 +24,7 @@ Checks changelog for misformatted records.
 ### Rationale
 
 There are some valid formats for changelog records. But we recommend using the most popular and utter form.
+
+### Links
+
+- https://docs.fedoraproject.org/en-US/packaging-guidelines/#changelogs
