@@ -23,4 +23,5 @@ List of all supported _perfecto_ checks.
 * [`PF21`](PF21) Checks `%check` scriptlet for using `%{_without_check}` and `%{_with_check}` macroses;
 * [`PF22`](PF22) Checks for single equals symbol in `%if` clause;
 * [`PF23`](PF23) Checks for useless slash between `%{buildroot}` and path macro;
-* [`PF24`](PF24) Checks for empty evaluated shell `if` clauses.
+* [`PF24`](PF24) Checks for empty evaluated shell `if` clauses;
+* [`PF25`](PF25) Checks the summary for useless dot at the end. 
