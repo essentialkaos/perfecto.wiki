@@ -24,4 +24,5 @@ List of all supported _perfecto_ checks.
 * [`PF22`](PF22) Checks for single equals symbol in `%if` clause;
 * [`PF23`](PF23) Checks for useless slash between `%{buildroot}` and path macro;
 * [`PF24`](PF24) Checks for empty evaluated shell `if` clauses;
-* [`PF25`](PF25) Checks for a useless period (_full stop_) at the end of the package summary. 
+* [`PF25`](PF25) Checks for a useless period (_full stop_) at the end of the package summary;
+* [`PF26`](PF26) Checks for `chmod` and `chown` commands usage in scriptlets.
