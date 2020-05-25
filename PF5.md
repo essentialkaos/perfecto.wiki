@@ -27,3 +27,5 @@ install -pm myapp %{buildroot}%{_usr}/
 ### Rationale
 
 `$RPM_BUILD_ROOT` and `$RPM_OPT_FLAGS` variables contain the same data as `%{buildroot}` and `%{optflags}` macroses.
+
+![error](https://gh.kaos.st/l/error.svg)
