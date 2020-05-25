@@ -23,3 +23,5 @@ rm -rf %{buildroot}
 ### Rationale
 
 Sometimes you can forget to remove spaces on the end of the lines.
+
+![notice](https://gh.kaos.st/l/notice.svg)
