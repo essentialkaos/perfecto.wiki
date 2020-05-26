@@ -28,3 +28,5 @@ rm -rf %{buildroot}
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/#_parallel_make
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/#_why_the_makeinstall_macro_should_not_be_used
+
+![warning](https://gh.kaos.st/l/warning.svg)
