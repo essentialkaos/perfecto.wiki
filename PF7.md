@@ -28,3 +28,5 @@ There are some valid formats for changelog records. But we recommend using the m
 ### Links
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/#changelogs
+
+![warning](https://gh.kaos.st/l/warning.svg)
