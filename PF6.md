@@ -24,3 +24,5 @@ rm -f %{buildroot}%{_usr}/file &>/dev/null || :
 ### Rationale
 
 There are too many ways to redirect output to `/dev/null`. We recommend using the most optimal and shortest way of doing this.
+
+![notice](https://gh.kaos.st/l/notice.svg)
