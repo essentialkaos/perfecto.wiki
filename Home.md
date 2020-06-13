@@ -25,4 +25,5 @@ List of all supported _perfecto_ checks.
 * [`PF23`](https://kaos.sh/perfecto/w/PF23) Checks for useless slash between `%{buildroot}` and path macro;
 * [`PF24`](https://kaos.sh/perfecto/w/PF24) Checks for empty evaluated shell `if` clauses;
 * [`PF25`](https://kaos.sh/perfecto/w/PF25) Checks for a useless period (_full stop_) at the end of the package summary;
-* [`PF26`](https://kaos.sh/perfecto/w/PF26) Checks for `chmod` and `chown` commands usage in scriptlets.
+* [`PF26`](https://kaos.sh/perfecto/w/PF26) Checks for `chmod` and `chown` commands usage in scriptlets;
+* [`PF27`](https://kaos.sh/perfecto/w/PF27) Checks for unclosed `if` conditions in scriptlets.
