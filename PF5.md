@@ -26,6 +26,20 @@ install -pm myapp %{buildroot}%{_usr}/
 
 ### Rationale
 
-`$RPM_BUILD_ROOT` and `$RPM_OPT_FLAGS` variables contain the same data as `%{buildroot}` and `%{optflags}` macroses.
+Variables contain the same data as macroses, there is no demand to mix them.
+
+| Variable | Macros |
+|----------|--------|
+| `$RPM_BUILD_ROOT` | `%{buildroot}` |
+| `$RPM_OPT_FLAGS` | `%{optflags}` |
+| `$RPM_LD_FLAGS` | `%{build_ldflags}` |
+| `$RPM_DOC_DIR` | `%{_docdir}` |
+| `$RPM_SOURCE_DIR` | `%{_sourcedir}` |
+| `$RPM_BUILD_DIR` | `%{_builddir}` |
+| `$RPM_ARCH` | `%{_arch}` |
+| `$RPM_OS` | `%{_os}` |
+| `$RPM_PACKAGE_NAME` | `%{name}` |
+| `$RPM_PACKAGE_VERSION` | `%{version}` |
+| `$RPM_PACKAGE_RELEASE` | `%{release}` |
 
 ![error](https://gh.kaos.st/l/error.svg)
