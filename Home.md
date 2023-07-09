@@ -27,3 +27,7 @@ List of all supported _perfecto_ checks.
 * [`PF25`](https://kaos.sh/perfecto/w/PF25) Checks for a useless period (_full stop_) at the end of the package summary;
 * [`PF26`](https://kaos.sh/perfecto/w/PF26) Checks for `chmod` and `chown` commands usage in scriptlets;
 * [`PF27`](https://kaos.sh/perfecto/w/PF27) Checks for unclosed `if` conditions in scriptlets.
+
+---- 
+
+▲ _If you want to ignore alert use [`ignore` directive](https://kaos.sh/perfecto/w/Ignoring-alerts)._
