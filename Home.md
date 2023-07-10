@@ -30,4 +30,4 @@ List of all supported _perfecto_ checks.
 
 ---- 
 
-▲ _If you want to ignore alert use [`ignore` directive](https://kaos.sh/perfecto/w/Ignoring-alerts)._
+▲ _If you want to ignore alert use [`ignore` directive or CLI options](https://kaos.sh/perfecto/w/Ignoring-alerts)._
