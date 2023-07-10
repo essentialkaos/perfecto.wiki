@@ -1,4 +1,13 @@
-Use directive `ignore` to disable any alerts for the next line:
+### Using CLI options
+
+You can provide one more ID's of checks to disable using option `-I`/`--ignore`:
+
+```bash
+perfecto -I PF2,PF12 myapp.spec
+```
+
+### Using directive
+Use directive `ignore` in your spec file to disable any alerts for the next line:
 
 ```spec
 pushd libressl-%{libre_ver}
