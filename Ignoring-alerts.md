@@ -6,7 +6,7 @@ You can provide one more ID's of checks to disable using option `-I`/`--ignore`:
 perfecto -I PF2,PF12 myapp.spec
 ```
 
-### Using directive
+### Using `ignore` directive
 Use directive `ignore` in your spec file to disable any alerts for the next line:
 
 ```spec
