@@ -6,6 +6,14 @@ You can provide one more ID's of checks to disable using option `-I`/`--ignore`:
 perfecto -I PF2,PF12 myapp.spec
 ```
 
+All `rpmlint` checks can be disabled using `-nl`/`--no-lint` option or by passing ID `LNT0` to `-I`/`--ignore` option:
+
+```bash
+perfecto --no-lint myapp.spec
+# or
+perfecto -I PF2,PF12,LNT0 myapp.spec
+```
+
 ### Using `ignore` directive
 Use directive `ignore` in your spec file to disable any alerts for the next line:
 
