@@ -1,4 +1,4 @@
-List of all supported _perfecto_ checks.
+List of all supported _perfecto_ checks:
 
 * [`PF1`](https://kaos.sh/perfecto/w/PF1) Checks all spec data for useless spaces;
 * [`PF2`](https://kaos.sh/perfecto/w/PF2) Checks all spec data for lines longer than 80 symbols;
