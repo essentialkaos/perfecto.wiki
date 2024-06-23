@@ -1,3 +1,5 @@
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /></p>
+
 ### Description
 
 Checks release tag for using `%{?dist}` macro.
@@ -22,6 +24,4 @@ There are several uses for a `%{?dist}` tag. The original purpose was so that a 
 ### Links
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/DistTag/
-
-![error](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg)
 
