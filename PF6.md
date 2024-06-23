@@ -1,3 +1,5 @@
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/notice.svg" /></p>
+
 ### Description
 
 Checks all scriptlets for dissimilar redirect to `/dev/null`.
@@ -24,5 +26,3 @@ rm -f %{buildroot}%{_usr}/file &>/dev/null || :
 ### Rationale
 
 There are too many ways to redirect output to `/dev/null`. We recommend using the most optimal and shortest way of doing this.
-
-![notice](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/notice.svg)
