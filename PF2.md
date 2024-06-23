@@ -1,24 +1,6 @@
 ### Description
 
-Checks full spec data for lines longer than 80 symbols.
-
-### Problematic code
-
-```specfile
-./configure --prefix=%{_sysconfdir}/%{name} --sbin-path=%{_sbindir}/%{name} --modules-path=%{_libdir}/%{name}/modules --conf-path=%{_sysconfdir}/%{name}/%{name}.conf --error-log-path=%{_logdir}/%{name}/error.log --http-log-path=%{_logdir}/%{name}/access.log
-```
-
-### Correct code
-
-```specfile
-./configure \
-    --prefix=%{_sysconfdir}/%{name} \
-    --sbin-path=%{_sbindir}/%{name} \
-    --modules-path=%{_libdir}/%{name}/modules \
-    --conf-path=%{_sysconfdir}/%{name}/%{name}.conf \
-    --error-log-path=%{_logdir}/%{name}/error.log \
-    --http-log-path=%{_logdir}/%{name}/access.log
-```
+Checks descriptions and changelog for lines longer than 80 symbols.
 
 ### Rationale
 
