@@ -24,4 +24,4 @@ rm -rf %{buildroot}
 
 Sometimes you can forget to remove spaces on the end of the lines.
 
-![notice](https://gh.kaos.st/l/notice.svg)
+![notice](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/notice.svg)
