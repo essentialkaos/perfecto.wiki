@@ -25,4 +25,4 @@ The macros for build system invocations (for example, `%configure`, `%cmake`, or
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/RPMMacros/
 
-![warning](https://gh.kaos.st/l/warning.svg)
+![warning](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg)
