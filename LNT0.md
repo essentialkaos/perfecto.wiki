@@ -1,4 +1,5 @@
 <p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg" /> <img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /></p>
+
 ### Description
 
 Generic check from [`rpmlint`](https://github.com/rpm-software-management/rpmlint).
