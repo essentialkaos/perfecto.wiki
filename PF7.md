@@ -29,4 +29,4 @@ There are some valid formats for changelog records. But we recommend using the m
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/#changelogs
 
-![warning](https://gh.kaos.st/l/warning.svg)
+![warning](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg)
