@@ -1,3 +1,4 @@
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg" /> <img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /></p>
 ### Description
 
 Generic check from [`rpmlint`](https://github.com/rpm-software-management/rpmlint).
@@ -9,5 +10,3 @@ Using this ID you can ignore all `rpmlint` alerts using `-I`/`--ignore` option:
 ```bash
 perfecto -I PF2,PF12,LNT0 myapp.spec
 ```
-
-![warning](https://gh.kaos.st/l/warning.svg) ![error](https://gh.kaos.st/l/error.svg)
