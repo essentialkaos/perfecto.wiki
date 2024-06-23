@@ -23,5 +23,5 @@ There are several uses for a `%{?dist}` tag. The original purpose was so that a 
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/DistTag/
 
-![error](https://gh.kaos.st/l/error.svg)
+![error](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg)
 
