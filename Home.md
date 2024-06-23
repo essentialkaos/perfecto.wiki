@@ -1,7 +1,7 @@
 List of all supported _perfecto_ checks:
 
 * [`PF1`](https://kaos.sh/perfecto/w/PF1) Checks all spec data for useless spaces;
-* [`PF2`](https://kaos.sh/perfecto/w/PF2) Checks all spec data for lines longer than 80 symbols;
+* [`PF2`](https://kaos.sh/perfecto/w/PF2) Checks descriptions and changelog for lines longer than 80 symbols;
 * [`PF3`](https://kaos.sh/perfecto/w/PF3) Checks release tag for using `%{?dist}` macro;
 * [`PF4`](https://kaos.sh/perfecto/w/PF4) Checks all scriptlets for using paths instead of macroses;
 * [`PF5`](https://kaos.sh/perfecto/w/PF5) Checks `build`, `install` and `clean` scriptlets for using variables instead of macroses;
