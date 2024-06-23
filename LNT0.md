@@ -1,4 +1,4 @@
-<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg" /> <img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /></p>
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg" /> <img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /> <img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/critical.svg" /></p>
 
 ### Description
 
