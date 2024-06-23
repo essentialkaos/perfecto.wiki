@@ -26,4 +26,4 @@ URL:      https://domain.com
 
 `URL` contains information about the official site of the project and could be used by users for searching for additional information. `Group` contains information used by various applications for creating repository listing pages (_like [`repoview`](https://github.com/essentialkaos/repoview-kaos#readme) for example_).
 
-![warning](https://gh.kaos.st/l/warning.svg) ![error](https://gh.kaos.st/l/error.svg)
+![warning](https://gh.kaos.st/l/warning.svg) ![error](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg)
