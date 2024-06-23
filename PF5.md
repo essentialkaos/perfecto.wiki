@@ -1,3 +1,5 @@
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg" /></p>
+
 ### Description
 
 Checks `build`, `install`, and `clean` scriptlets for using variables instead of macroses.
@@ -41,5 +43,3 @@ Variables contain the same data as macroses, there is no demand to mix them.
 | `$RPM_PACKAGE_NAME` | `%{name}` |
 | `$RPM_PACKAGE_VERSION` | `%{version}` |
 | `$RPM_PACKAGE_RELEASE` | `%{release}` |
-
-![error](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg)
