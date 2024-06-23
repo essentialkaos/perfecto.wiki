@@ -1,3 +1,5 @@
+<p align="right"><img src="https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg" /></p>
+
 ### Description
 
 Checks all scriptlets for using paths instead of macroses.
@@ -24,5 +26,3 @@ The macros for build system invocations (for example, `%configure`, `%cmake`, or
 ### Links
 
 - https://docs.fedoraproject.org/en-US/packaging-guidelines/RPMMacros/
-
-![warning](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/warning.svg)
