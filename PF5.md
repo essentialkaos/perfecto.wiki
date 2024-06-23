@@ -42,4 +42,4 @@ Variables contain the same data as macroses, there is no demand to mix them.
 | `$RPM_PACKAGE_VERSION` | `%{version}` |
 | `$RPM_PACKAGE_RELEASE` | `%{release}` |
 
-![error](https://gh.kaos.st/l/error.svg)
+![error](https://raw.githubusercontent.com/essentialkaos/perfecto/develop/.github/images/badges/error.svg)
