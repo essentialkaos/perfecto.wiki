@@ -37,6 +37,9 @@ Source3:  %{name}-%{version}-3.tar.gz
 Source4:  %{name}-%{version}-4.tar.gz
 ```
 
+> [!NOTE]  
+> You can use `perfecto:absolve` or `perfecto:disable` as well as `perfecto:ignore`.
+
 ### Using `target` directive
 Use directive `target` in your spec file to disable check on some systems.
 
